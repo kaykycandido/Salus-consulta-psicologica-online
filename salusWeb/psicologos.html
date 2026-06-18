@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="icon" type="image/png" href="img/salus.png">
+    <link rel="stylesheet" href="css/design.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="../script/jquery-3.7.1.js" defer></script>
+    <script src="../script/jquery_mask.js" defer></script>
+    <script src="../script/scriptWeb.js" defer></script>
+    
+    <title>Salus - Atendimento psicólogico para estudantes</title>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <span  id="heroInicio"></span>
+    <header>
+
+        <div class="logo">
+            <h1>Salus</h1>
+        </div>
+
+        <nav>
+            <a href="#heroInicio">Início</a>
+            <a href="#comofunciona">Como funciona</a>
+            <a href="index.html">Sou Aluno</a>
+        </nav>
+
+        <div class="headerButtons">
+
+            <a href="../loginUsu/loginPsi.php" class="btnPrimary">
+                Entrar
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <!-- TEXTO -->
+
+        <div class="heroText">
+
+            <h1>
+                Atenda <span>online.</span><br>
+                Gerencie sua agenda.<br>
+                Transforme <span>mentes.</span>
+            </h1>
+
+            <p>
+                A Salus conecta você a alunos que buscam apoio psicológico
+                de forma prática, segura e humanizada.
+            </p>
+
+            <div class="heroButtons">
+
+                <a href="#form" class="btnPrimary">
+                    Começar a atender
+                </a>
+
+            </div>
+
+            <div class="heroInfo">
+
+                <div class="infoItem">
+                    Segurança e sigilo
+                </div>
+
+                <div class="infoItem">
+                    Agenda flexível
+                </div>
+
+                <div class="infoItem">
+                    Atendimento online
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- IMAGEM -->
+
+        <div class="heroImage">
+
+            <img id="heroPsi" src="img/psi.jpg" alt="">
+
+            <div class="floatingCard card1">
+                <h3>Mais pacientes</h3>
+                <p>Conectamos você a alunos.</p>
+            </div>
+
+            <div class="floatingCard card2">
+                <h3>Agenda flexível</h3>
+                <p>Atenda quando quiser.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- BENEFÍCIOS -->
+
+    <section class="benefits">
+
+        <div class="sectionTitle">
+
+            <span>POR QUE ESCOLHER A SALUS?</span>
+
+            <h2>
+                Benefícios para sua prática
+            </h2>
+
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <div class="icon" id="icon1"></div>
+
+                <h3>Autonomia</h3>
+
+                <p>
+                    Organize seus horários e atendimentos.
+                </p>
+
+            </div>
+
+            <div class="card" >
+
+                <div class="icon" id="icon2"></div>
+
+                <h3>Mais visibilidade</h3>
+
+                <p>
+                    Seja encontrado por estudantes.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icon" id="icon3"></div>
+
+                <h3>Segurança</h3>
+
+                <p>
+                    Seus dados protegidos e seguros.
+                </p>
+
+            </div>
+
+        </div>
+        <span id="comofunciona"></span>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+
+    <section class="steps">
+
+        <div class="sectionTitle">
+
+            <span>COMO FUNCIONA</span>
+
+            <h2>
+                É simples começar
+            </h2>
+
+        </div>
+
+        <div class="stepsContainer">
+
+            <div class="step">
+
+                <div class="number">
+                    1
+                </div>
+
+                <h3>Crie seu perfil</h3>
+
+                <p>
+                    Faça seu cadastro rapidamente.
+                </p>
+
+            </div>
+
+            <div class="step">
+
+                <div class="number">
+                    2
+                </div>
+
+                <h3>Administre seu perfil</h3>
+
+                <p>
+                    Divulgue suas informações.
+                </p>
+
+            </div>
+
+            <div class="step">
+
+                <div class="number">
+                    3
+                </div>
+
+                <h3>Defina horários</h3>
+
+                <p>
+                    Configure sua agenda.
+                </p>
+
+            </div>
+
+            <div class="step">
+
+                <div class="number">
+                    4
+                </div>
+
+                <h3>Receba alunos</h3>
+
+                <p>
+                    Conecte-se com estudantes.
+                </p>
+
+            </div>
+
+        </div>
+                <span id="form"></span>
+    </section>
+    <div id="formulario"> 
+            
+            <h2 id="titl">Envie seus dados e <br> aguarde nosso contato!</h2>
+            <form id="Contato">
+           
+            <section id="formCentro">
+                <section id="direcao1">
+
+                    <section >   
+                        <label for="">Nome Completo<span class="obrigatorio">*</span></label>
+                        <input id="nomePsi" class="InserirDados" type="text" name="namePsi" placeholder="Digite seu nome" required="required"></input>
+                    </section>
+
+                    <section>
+                        <label for="">E-mail <span class="obrigatorio">*</span></label>
+                        <input id="emailPsi" class="InserirDados" type="email" name="emailPsi" placeholder="Digite seu email" required="required" ></input>
+                    </section> 
+
+                </section>
+                
+                <section id="direcao2"> 
+
+                    <section> 
+                        <label for="">Telefone <span class="obrigatorio">*</span></label>
+                        <input id="fonePsi" class="InserirDados" type="tel" name="fonePsi" placeholder="Digite seu telefone" required="required" onclick="formatacao()"></input>
+                    </section>
+
+                    <section>
+                    <label for="" >CRP <span class="obrigatorio">*</span></label>
+                    <input id="crpPsi" class="InserirDados"  type="text" name="crpPsi" placeholder="Digite seu CRP" required="required" onclick="formatacao()"></input>
+
+                    <input id="statPsi" type="hidden" name="statPsi" value="AN">
+                    </section>
+                    
+                </section>
+            </section>
+                <input onclick="cadastroPsi()" id="msgPsi" type="button" value="Enviar Cadastro"></input>
+            </form>
+        </div>
+<footer>
+
+    <div class="footerContainer">
+
+        <!-- LOGO / DESCRIÇÃO -->
+
+        <div class="footerAbout">
+
+            <h2>Salus</h2>
+
+            <p>
+                Conectando estudantes e psicólogos
+                para uma jornada acadêmica mais leve,
+                saudável e acolhedora.
+            </p>
+
+        </div>
+
+        <!-- LINKS -->
+
+        <div class="footerLinks">
+
+            <h3>Navegação</h3>
+
+            <a href="#heroInicio">Início</a>
+            <a href="#comofunciona">Como funciona</a>
+            <a href="index.html">Aluno</a>
+            <a href="">Sobre nós</a>
+
+        </div>
+
+        <!-- SUPORTE -->
+
+        <div class="footerLinks">
+
+            <h3>Suporte</h3>
+
+            <a href="">Central de ajuda</a>
+            <a href="">Privacidade</a>
+            <a href="">Termos de uso</a>
+            <a href="">Contato</a>
+
+        </div>
+
+        <!-- CONTATO -->
+
+        <div class="footerContact">
+
+            <h3>Contato</h3>
+
+            <p>Salusadministrador@gmail.com</p>
+
+            <p>(11) 99999-9999</p>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER BOTTOM -->
+
+    <div class="footerBottom">
+
+        <p>
+            © 2026 Salus - Todos os direitos reservados
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

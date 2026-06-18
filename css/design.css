@@ -1,0 +1,1028 @@
+body{
+
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box; /*Tudo que for aplicado nos objetos filhos não ira transpassar o objeto pai*/
+    background-color: #f8faf8;/*#ecfffd*/
+}
+
+:root{
+    --cor-salus:#00686C;
+    --cor-white:white;
+    --cor-white2:#f8faf8;
+    --cor-destaque:#39BA4B;
+    --cor-texto:#1e293b;
+}
+
+/*-------------------------------------------------------------------------------------------
+////////////////////////////////////////////
+            PAGINA -  LOGIN
+////////////////////////////////////////////
+-------------------------------------------------------------------------------------------*/
+/*DIVISÂO DA TELA EM 50 50*/
+
+.container{
+
+    display: flex;
+    height: 100%;
+    background-color:#00686C;
+
+}
+.lado-1{
+    
+    display: flex;
+    justify-content: center; /* horizontal */
+    align-items: center;
+    box-sizing: border-box;
+    position: relative;
+    background-color: #00686C;
+    width: 60%;
+   
+}
+
+#recepcao{
+    width: 700px;
+    margin: auto;
+    justify-content: center;
+    text-align: center;
+
+    h2{
+        font-size: 30px;
+        width: 100%;
+        margin: auto;
+    }
+}
+/*#terapia-1{
+    
+    margin: auto;
+}
+*/
+#terapia-2{
+  
+   font-size: 28px;
+   color: #e0f3f1;
+    
+}
+
+.lado-2{
+    display: flex;
+    justify-content: center; /* horizontal */
+    align-items: center;     /* vertical */
+    height: 100vh;          /* altura da tela */
+    width: 40%;
+    background-color: #f8faf8;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+/* FORMULARIO */
+#form-login{
+    display: grid;
+    height: 70%;
+    width: 100%;
+    padding: 20px;
+    /*background-color: aqua;*/
+    /*overflow-y: scroll;OVERFLOW - Como o elemento ira se comportar caso ultrapasse a página*/
+}
+
+.inpLogin{
+    position: relative;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    cursor: initial;/*Cursor de digitação*/
+    color: #7a7a7a;
+    max-height: 45px;
+    background-color: white;
+    max-width: 100%;
+}
+
+.legendErro{
+    color: rgb(213, 18, 18) !important;
+}
+.msgDeErro{
+    border: 2px solid rgb(213, 18, 18);
+    border-radius: 10px;
+}
+
+#field-logo{
+    
+    display: flex;
+    justify-content: center;
+    max-height: 80px;
+    border: none;
+
+}
+
+/*NOME E LOGO SALUS*/
+
+#nome_salus{
+    position: relative;
+    top: 10px;
+}
+
+#logo_salus{
+    margin-right: 12px;
+    border-radius: 50%;
+    box-shadow: 2px 2px 6px rgb(144, 143, 143);
+}
+
+.inpLogin legend{
+    padding: 0 6px;
+    color: #5d5d5d;
+    font-size: 15px;
+}
+
+#msgerro{
+    position: relative;
+    font-size: 12px;
+    bottom: 44px;
+    right: 8px;
+    color: rgb(213, 18, 18);
+}
+
+
+/*CAMPOS DE TEXTO*/
+.inpts-text{
+    position: relative;
+    bottom: 35px;
+    right: 10px;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(245, 245, 245);
+    width: 104%;
+    min-height: 50px;
+    font-size: 16px;
+    background: transparent;
+}
+
+.inpts-text:hover .campo{
+    border: 2px solid #39BA4B;
+}
+
+/*BOTÔES*/
+
+#campo-btn{
+    border: none;
+}
+
+.btn-form{
+    display: flex;
+    margin: 5px;
+    font-size: medium;
+    font-weight: bold;
+    color: white;
+    border: 2px solid #39BA4B;
+    padding: 0px 30px;
+    border-radius: 10px;
+    background-color: #39BA4B;
+    cursor: pointer;
+    transition: background 0.3s ease, color 0.3s ease;/*Transição da propriedade escolhida*/
+            /*propriedade, duração, ponto de inicio*/
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-form:hover{
+    font-weight: bold;
+    background-color: white;
+    color: #39BA4B;
+}
+
+#btn-1{
+    color: #39BA4B;
+    background-color: white;
+    border: 2px solid #39BA4B;
+    transition: transform 0.5s , box-shadow 0.5s;
+    text-decoration: none;
+
+}
+
+#btn-1:hover{
+    background-color: rgb(246, 246, 246);
+}
+
+#btn-alterarSenha{
+    font-size: 14px;
+    margin-left: 6px;
+    cursor: pointer;
+    color: black;
+    text-decoration: none;
+
+}
+
+#formLoginUser{
+    display: flex;
+    width: 100%;
+    height: max-content;
+    justify-content: center;
+    align-items: center;
+    gap: 8%;
+
+    a{
+        width: 35%;
+        align-items: center;
+        text-align: center;
+        text-decoration: none;
+        color: #1e293b;
+        cursor: pointer;
+        border-bottom: 3px solid #7a7a7a;
+
+        &:hover{
+            border-bottom: 3px solid #3ab34a;
+        }
+    }
+}
+
+
+/*----------------------------------------------------------------------------------------------------
+////////////////////////////////////////////
+    PAGINA -  ALTERAR SENHA DE USUARIO
+////////////////////////////////////////////
+----------------------------------------------------------------------------------------------------*/
+#pg{
+      margin: 0; 
+      padding: 0;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background:#00686C;  /*#e0f3f1*/
+    }
+
+
+#form-novaSenha #field-campo{
+    border-radius: 6px;
+    max-width: 60%;
+    height: 30px;
+    border: 2px solid #ccc;
+    background-color: white;
+}
+
+#form-novaSenha #field-campo legend{
+    padding: 0 5px;
+    color: #5d5d5d;
+    margin: 2px;
+}
+
+#field-campo #cpf{
+    position: relative;
+    bottom: 9px;
+    outline: none;
+    border: none;
+    cursor: initial;
+    width: 100%;
+    height: 25px;
+    background-color: white;
+}
+
+/*-------------------------
+        BOTÕES FORM UPDATE
+--------------------------*/
+#field-btn{
+    border: none;
+}
+
+#field-btn input{
+    margin: 5px 0px;
+    padding: 5px;
+    text-align: center;
+    width: 80%;
+    height: 35px;
+    color: white;
+    background-color: #39BA4B;
+    border: 2px solid #39BA4B;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/*----------------------------------------------------------------------------------------------------
+////////////////////////////////////////////
+    PAGINA -  SALUS HOME
+////////////////////////////////////////////
+----------------------------------------------------------------------------------------------------*/
+
+#menu{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;/*Alinha na horizontal*/
+    background-color: var(--cor-salus);
+    width: 100%;
+    height: 80px;
+    gap: 40px;
+    border-bottom: 1px solid #ccc;
+
+    ul{
+        display: flex;
+        justify-content: flex-end;
+        margin: 0;
+        width: 70%;
+        height: 100%;
+        gap: 20px;
+
+        li{
+            display: flex; /*Posiciona os objetos um ao lado do outro*/
+            height: 100%;
+            align-items: center;
+            cursor: pointer;
+
+            a{
+                box-sizing: border-box;
+                color: var(--cor-white);
+                text-decoration: none; /*Sem decoração no texto*/
+                font-weight: 800;
+
+                &:hover{
+                background-color:cadetblue;
+                border-radius: 4px;
+                }
+            }
+        }
+    }
+}
+
+.perfilUsuario{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 70px 70px;
+    border: solid 4px #3ab34a;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    box-shadow: 2px 2px 6px rgb(144, 143, 143);
+}
+#perfilMenu{
+    width: 55px;
+    height: 55px;
+    border: none;
+    box-shadow: none;
+}
+
+#divInicial{
+    display: flex;
+    height: 100vh;
+    background-color: var(--cor-white2);
+    box-sizing: border-box;
+}
+
+#divFunc{
+    display: flex;
+    flex-direction: column;
+    min-width: 12%;
+    background-color: var(--cor-salus);
+    border-right: 1px solid #ccc;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.182);
+        
+}
+#divFunc ul{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 0px 0px 0px 10px;
+        
+        li{
+            color: var(--cor-white);
+            margin-top: 10px;
+            font-size: 14px;
+            list-style: none;
+            text-align: start;
+            cursor: pointer;
+        }
+
+    }
+
+.FuncOcultas{
+    border-left: solid 1px #ccc;
+    margin-left: 17px;
+}    
+
+.funcLi{
+    size: 40px;
+}
+
+#divFluxo{
+    position: relative;
+    min-width: 87.9%;
+}
+
+#salusNome{
+    color: #1e293b;/*#2f855a*/
+    font-size: 2rem;
+    text-decoration: none;
+}
+
+#SalusNome{
+    display: flex;
+    height: 14%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#SalusNome a{
+    
+    color: var(--cor-white);/*#2f855a*/
+    font-size: 2rem;
+    text-decoration: none;
+}
+
+menu li #img-perfil{
+    margin: 0;
+    padding: 6px;
+    color: black;
+}
+
+#sec-1{
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    height: min-content;
+    border-radius: 8px;
+    padding: 10px;
+}
+#sec-2{
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: min-content;
+    border-radius: 8px;
+    padding: 10px;
+}
+.div-1{
+    margin-top: 3%;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    height: 120px;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.182);
+}
+
+#div-infor{
+    display: flex;
+    width: 45%;
+    align-items: center;
+    gap: 3%;
+}
+
+#div-inforPsi{
+    display: flex;
+    justify-content: space-between;
+    width: 49%;
+    align-items: center;
+    gap: 3%;
+}
+
+#infor-usu{
+    height: 100%;
+    width: 34%;
+
+    h2{
+        color: var(--cor-texto);
+        width: max-content;
+    }
+}
+
+#divConsulta{
+    display: flex;
+    flex-direction: column;
+    width: 66%;
+    height: 100%;
+    padding: 4px;
+    text-align:center;
+    margin-top: 2%;
+    gap: 4%;
+
+    p{
+        margin: 0;
+    }
+}
+#verMaisConsulta{
+
+    height: max-content;
+}
+
+#sec-consulta{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 61%;
+    margin: auto;
+    max-height: 45px;
+    margin-top: 2px;
+    padding: 14px;
+}
+
+#btn-agendar{
+
+    align-items: center;
+    justify-content: center;
+    padding: 10px 24px;
+    text-decoration: none;
+    border: none;
+    border-radius: 14px;
+    background: #3ab34a;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+    /*margin-right: 15px;*/
+
+    a{
+        text-decoration: none;
+        color:var(--cor-white);
+    }
+
+    &:hover{
+        background-color: #2c8538;
+    }
+}
+
+
+/*//////////////////////////////////////////////
+                DATA E HORA
+/////////////////////////////////////////////*/
+#div-rel{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 15%;
+    margin-left: 10px;
+    
+    div{
+        display: flex;
+        flex-direction: column;
+    }
+}
+#div-relB{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: max-content;
+    padding-right: 10px;
+    
+    div{
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+#sec-1 h2{
+    color: #1e293b;
+    margin-left: 5px;
+    margin-top: 8px;
+}
+#relogio{
+    color: #1e293b;
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+#data{
+    color: #1e293b;
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+/*////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+                    Página Psi
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+#divPsi{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    height: 78vh;
+    align-items: center;
+    overflow-y: scroll;
+}
+
+.blocoPsi{
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    min-height: 220px;
+    width: 57%;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.182);
+    margin-bottom: 20px;
+}
+
+#bPsiPessoais{
+    display: flex;
+    margin-top: 10px;
+    gap: 4px;
+    width: max-content;
+    height: max-content;
+
+    #inforsPsi{
+        margin-top: 5px;
+        gap: 2px;
+    }
+}
+
+#historico{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 47%;
+    height: 280px;
+    padding: 20px;
+    border-radius: 10px;
+    margin: auto;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.182);
+    background-color: var(--cor-white);
+    
+    h2{
+        display: flex;
+        align-items: center;
+        margin-top: 0%;
+        margin-bottom: 0%;
+        gap: 4px;
+        color: var(--cor-texto);
+        padding-bottom: 3px;
+        border-bottom: 1px solid #ccc;
+    }
+}
+#ogHistorico{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 90%;
+    border-radius: 6px;
+    gap: 27px;
+}
+/*///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+                            Logoff
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+
+#Logoff{
+    position: fixed;
+    display: none;
+    flex-direction: column;
+    right: 0;
+    height: 100%;
+    width: 260px;
+    padding: 15px;
+    font-size: 1rem;
+    color: var(--cor-texto);
+    background-color: var(--cor-white);
+    border-left: solid 1.5px var(--cor-white);
+    box-shadow: -6px 5px 16px rgba(0, 0, 0, 0.182);;
+    border-top-left-radius: 14px;
+    border-bottom-left-radius: 14px;
+    gap: 4px;
+}
+
+#btn-logOff{
+
+    background-color: red;
+    color: var(--cor-white);
+    padding: 12px 20px;
+    border: none;
+    border-radius: 24px;
+    width: 100%;
+    cursor: pointer;
+
+        &:hover{
+            background-color: rgb(213, 18, 18);
+        }
+}
+
+ a{
+    text-decoration: none;
+    cursor: pointer;
+
+    #btn-perfil{
+    background-color: #39BA4B;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 24px;
+    width: 100%;
+    color: var(--cor-white); 
+    cursor: pointer;
+
+        &:hover{
+            background-color: #2c8538;
+        }
+    }
+}
+#infosAluno{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+
+    img{
+        cursor: pointer;
+    }
+    
+}
+    #nomeLogoff{
+        margin-top: 2px;
+        width: 100%;
+        font-size: 1.1rem;
+    }
+
+.camposInfors{
+    padding: 4px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    margin: 5px;
+    margin-top: 7px;
+    background-color: #f5f7fa;
+    border-radius: 6px;
+}
+/*----------------------------------------------------------------------------------------------------
+////////////////////////////////////////////
+        DESIGN MODELO DE FORMULARIO
+////////////////////////////////////////////
+----------------------------------------------------------------------------------------------------*/
+
+    .form-mdl-body{
+        padding: 10px;
+        height: max-content;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: #00686C;
+    }
+
+    .form-modelo{
+        width: 50%;
+        background:#f8faf8;/*#e0f3f1*/
+        padding: 28px;
+        border-radius: 16px;
+        box-shadow: 0 7px 20px rgba(0,0,0,0.08);
+        border: 1px solid #e5e7eb;
+      
+        form{
+          display: grid;
+          gap: 10px;
+        }
+
+    }
+
+    .form-mdl-title{
+        text-align: center;
+        margin-bottom: 20px;
+        color: #1f3a5f;
+        font-size: 22px;
+        margin: 7px;
+        margin-bottom: 10px;
+    }
+
+    .form-mdl-campos{
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 4px;
+    }
+
+    .form-mdl-lbl{
+      font-size: 14px;
+      color: #374151;
+      margin-bottom: 5px;
+    }
+
+    .form-mdl-subtitle{
+    text-align: center;
+    color: #64748b;
+    margin-top: -10px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+    }
+
+    .form-mdl-input{
+      padding: 12px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 14px;
+      outline: none;
+      transition: border-color .12s, box-shadow .12s;
+      background-color: rgb(245, 245, 245);
+
+        &:focus{
+        border-color:#00686C;
+        box-shadow: 0 0 0 2px #00686C;
+        }
+    }
+
+    .form-mdl-btn {
+        display: flex;
+        padding: 10px;
+        background: #39BA4B;
+        color: #fff;
+        font-size: 16px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        text-decoration: none;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .form-mdl-btn:hover{
+      background-color: #34a042;
+    }
+
+    .form-mdl-lbl:has(+input:required)::after{
+        content: " *";
+        color: red;
+    }
+
+/*---------------------------------------------------------------------------------------------*/
+
+/*//////////////////////////////////////////// ////////////////////////////
+                    Design status
+///////////////////////////////////////////////////////////////////////*/
+.status{
+
+    padding:8px 12px;
+
+    border-radius:20px;
+
+    font-size:.85rem;
+
+    font-weight:bold;
+
+}
+
+.pendente{
+
+    background: #E0D46A;
+
+    color: #C89B00;
+
+}
+
+.concluida{
+
+    background:#DDF3E3;
+
+    color:#00875A;
+
+}
+
+.cancelada{
+
+    background:#fee2e2;
+
+    color:#dc2626;
+
+}
+
+/*/////MEDIA SCREEN////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+
+/* NOTEBOOK */
+@media (max-width:1200px){
+
+    .camposInfors{
+        width:100%;
+    }
+
+}
+
+/* TABLET */
+@media (max-width:992px){
+
+    .container{
+        flex-direction:column;
+    }
+
+    .lado-1,
+    .lado-2{
+        width:100%;
+    }
+
+    .cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .perfil-topo{
+        flex-direction:column;
+    }
+
+}
+
+/* CELULAR */
+@media (max-width:768px){
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+    .perfil-topo{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .foto-area{
+        margin:auto;
+    }
+
+    .row{
+        flex-direction:column;
+    }
+
+    .row input,
+    .row select,
+    .row textarea{
+        width:100%;
+    }
+
+}
+
+/* =========================
+   NOTEBOOK
+========================= */
+@media (max-width: 1200px){
+
+    #recepcao{
+        width: 90%;
+    }
+
+}
+
+/* =========================
+   TABLET
+========================= */
+@media (max-width: 992px){
+
+    .container{
+        flex-direction: column;
+        min-height: 100vh;
+    }
+
+    .lado-1{
+        width: 100%;
+        min-height: 300px;
+        padding: 20px;
+    }
+
+    .lado-2{
+        width: 100%;
+        border-radius: 0;
+        height: auto;
+        min-height: 600px;
+    }
+
+    #recepcao{
+        width: 100%;
+    }
+
+    #form-login{
+        width: 90%;
+        margin: auto;
+    }
+
+}
+
+/* =========================
+   CELULAR
+========================= */
+@media (max-width: 768px){
+
+    #recepcao h2{
+        font-size: 22px;
+    }
+
+    #terapia-2{
+        font-size: 18px;
+    }
+
+    .lado-1{
+        min-height: 220px;
+    }
+
+    .lado-2{
+        padding: 20px 10px;
+    }
+
+    #form-login{
+        width: 100%;
+        padding: 10px;
+    }
+
+    .btn-form{
+        width: 100%;
+    }
+
+    #formLoginUser{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #formLoginUser a{
+        width: 100%;
+    }
+
+}
