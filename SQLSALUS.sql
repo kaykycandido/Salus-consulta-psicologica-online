@@ -320,7 +320,6 @@ WHERE TABLE_TYPE = 'BASE TABLE';
 update Psicologo set statusPsi='A' where idPsicologo=6
 
 update Horarios set sttsHorario='D' 
-select *  from Aluno where cpf=12345678901 OR email= 'kaykycandido0@gmail.com'
 
 drop database SALUS
 
